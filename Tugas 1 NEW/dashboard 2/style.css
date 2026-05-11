@@ -1,0 +1,69 @@
+:root {
+    --ut-blue: #003d79;
+    --ut-yellow: #f1b400;
+}
+
+body {
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.circle-decoration {
+    position: absolute;
+    top: -2.5rem;
+    left: -2.5rem;
+    width: 8rem;
+    height: 8rem;
+    background-color: #dbeafe; /* blue-100 */
+    border-radius: 9999px;
+    opacity: 0.5;
+}
+
+.search-btn {
+    background-color: var(--ut-yellow);
+    color: #4a3a00;
+    font-weight: bold;
+}
+
+.summary-card {
+    background-color: var(--ut-blue);
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 61, 121, 0.2);
+}
+
+/* Timeline Styling */
+.timeline-container {
+    position: relative;
+    padding-left: 30px;
+}
+
+.timeline-container::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 5px;
+    bottom: 5px;
+    width: 2px;
+    background: #e2e8f0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 0;
+    width: 16px;
+    height: 16px;
+    background: var(--ut-yellow);
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 2px var(--ut-yellow);
+    z-index: 10;
+}
+
+.timeline-dot.active {
+    box-shadow: 0 0 15px var(--ut-yellow);
+}
+
+.status-icon {
+    font-size: 1.5rem;
+    color: var(--ut-blue);
+}

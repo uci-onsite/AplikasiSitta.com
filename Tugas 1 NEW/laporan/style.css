@@ -1,0 +1,16 @@
+/* Mengimpor font family yang mirip dengan desain UI modern */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Sedikit efek hover pada list item untuk interaktivitas */
+.list-item-hover {
+    transition: all 0.2s ease-in-out;
+}
+.list-item-hover:hover {
+    transform: translateX(4px);
+    background-color: #f8fafc; /* Tailwind slate-50 */
+    border-radius: 8px;
+}
